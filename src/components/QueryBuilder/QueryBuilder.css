@@ -1,0 +1,54 @@
+.query-builder {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.group {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.condition {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+select, input {
+  padding: 6px 10px;
+  border: 1px solid #007bff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.output-box {
+  margin-top: 25px;
+  padding: 15px;
+  background: #272822;
+  color: #e9e9e9;
+  border-radius: 10px;
+  font-family: monospace;
+  font-size: 14px;
+}
